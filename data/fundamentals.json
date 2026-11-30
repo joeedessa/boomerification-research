@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Company fundamentals from SEC XBRL frames \u2014 revenue and operating margin, used to test the utilisation and wage findings against filed numbers rather than sector narrative.",
-  "as_of": "2026-11-23T19:10:04+00:00",
+  "as_of": "2026-11-30T20:08:35+00:00",
   "years": [
    2019,
    2020,
@@ -43,6 +43,17 @@
   ]
  },
  "corporate_actions": {
+  "ALC": {
+   "kind": "stopped-reporting",
+   "severity": "medium",
+   "detail": "last periodic filing 2026-02-24 (9 months ago)",
+   "cik": 1167379,
+   "sec_name": "ALCON INC",
+   "current_tickers": [
+    "ALC"
+   ],
+   "former_names": []
+  },
   "APO": {
    "kind": "review",
    "severity": "low",
@@ -1159,12 +1170,12 @@
     "2021": -2.6,
     "2022": -23.7,
     "2023": -19.0,
-    "2024": -6.5,
-    "2025": -5.1
+    "2024": -6.3,
+    "2025": -3.6
    },
    "revenue_cagr_pct": 89.4,
    "revenue_span": "CY2020-CY2025",
-   "margin_delta_pp": 114.8,
+   "margin_delta_pp": 116.3,
    "margin_span": "CY2020-CY2025"
   },
   "ISRG": {
