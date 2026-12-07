@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Company fundamentals from SEC XBRL frames \u2014 revenue and operating margin, used to test the utilisation and wage findings against filed numbers rather than sector narrative.",
-  "as_of": "2026-11-30T20:08:35+00:00",
+  "as_of": "2026-12-07T20:41:40+00:00",
   "years": [
    2019,
    2020,
@@ -67,18 +67,6 @@
    "former_names": [
     "Tango Holdings, Inc."
    ]
-  },
-  "BC": {
-   "kind": "review",
-   "severity": "low",
-   "detail": "25-NSE filed 2025-12-01 while still listed \u2014 usually a single security class, worth a look",
-   "cik": 14930,
-   "sec_name": "BRUNSWICK CORP",
-   "current_tickers": [
-    "BC",
-    "BC-PC"
-   ],
-   "former_names": []
   },
   "CCRN": {
    "kind": "gone",
@@ -178,9 +166,9 @@
    "former_names": []
   },
   "TRI": {
-   "kind": "review",
-   "severity": "low",
-   "detail": "25 filed 2026-11-13 while still listed \u2014 usually a single security class, worth a look",
+   "kind": "stopped-reporting",
+   "severity": "medium",
+   "detail": "last periodic filing 2026-03-05 (9 months ago)",
    "cik": 1075124,
    "sec_name": "THOMSON REUTERS CORP /CAN/",
    "current_tickers": [
@@ -190,6 +178,17 @@
    "former_names": [
     "THOMSON CORP /CAN/"
    ]
+  },
+  "VIK": {
+   "kind": "stopped-reporting",
+   "severity": "medium",
+   "detail": "last periodic filing 2026-03-03 (9 months ago)",
+   "cik": 1745201,
+   "sec_name": "Viking Holdings Ltd",
+   "current_tickers": [
+    "VIK"
+   ],
+   "former_names": []
   }
  },
  "companies": {
