@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Company fundamentals from SEC XBRL frames \u2014 revenue and operating margin, used to test the utilisation and wage findings against filed numbers rather than sector narrative.",
-  "as_of": "2026-12-07T20:41:40+00:00",
+  "as_of": "2026-12-15T03:27:57+00:00",
   "years": [
    2019,
    2020,
@@ -46,7 +46,7 @@
   "ALC": {
    "kind": "stopped-reporting",
    "severity": "medium",
-   "detail": "last periodic filing 2026-02-24 (9 months ago)",
+   "detail": "last periodic filing 2026-02-24 (10 months ago)",
    "cik": 1167379,
    "sec_name": "ALCON INC",
    "current_tickers": [
@@ -154,9 +154,9 @@
    "former_names": []
   },
   "SNN": {
-   "kind": "review",
-   "severity": "low",
-   "detail": "25-NSE filed 2026-10-05 while still listed \u2014 usually a single security class, worth a look",
+   "kind": "stopped-reporting",
+   "severity": "medium",
+   "detail": "last periodic filing 2026-03-16 (9 months ago)",
    "cik": 845982,
    "sec_name": "SMITH & NEPHEW PLC",
    "current_tickers": [
@@ -179,6 +179,17 @@
     "THOMSON CORP /CAN/"
    ]
   },
+  "UBS": {
+   "kind": "stopped-reporting",
+   "severity": "medium",
+   "detail": "last periodic filing 2026-03-09 (9 months ago)",
+   "cik": 1610520,
+   "sec_name": "UBS Group AG",
+   "current_tickers": [
+    "UBS"
+   ],
+   "former_names": []
+  },
   "VIK": {
    "kind": "stopped-reporting",
    "severity": "medium",
@@ -189,6 +200,19 @@
     "VIK"
    ],
    "former_names": []
+  },
+  "ZBH": {
+   "kind": "review",
+   "severity": "low",
+   "detail": "25-NSE filed 2026-12-14 while still listed \u2014 usually a single security class, worth a look",
+   "cik": 1136869,
+   "sec_name": "ZIMMER BIOMET HOLDINGS, INC.",
+   "current_tickers": [
+    "ZBH"
+   ],
+   "former_names": [
+    "ZIMMER HOLDINGS INC"
+   ]
   }
  },
  "companies": {
