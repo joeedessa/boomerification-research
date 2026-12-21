@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Company fundamentals from SEC XBRL frames \u2014 revenue and operating margin, used to test the utilisation and wage findings against filed numbers rather than sector narrative.",
-  "as_of": "2026-12-15T03:27:57+00:00",
+  "as_of": "2026-12-21T16:46:57+00:00",
   "years": [
    2019,
    2020,
@@ -168,7 +168,7 @@
   "TRI": {
    "kind": "stopped-reporting",
    "severity": "medium",
-   "detail": "last periodic filing 2026-03-05 (9 months ago)",
+   "detail": "last periodic filing 2026-03-05 (10 months ago)",
    "cik": 1075124,
    "sec_name": "THOMSON REUTERS CORP /CAN/",
    "current_tickers": [
@@ -193,7 +193,7 @@
   "VIK": {
    "kind": "stopped-reporting",
    "severity": "medium",
-   "detail": "last periodic filing 2026-03-03 (9 months ago)",
+   "detail": "last periodic filing 2026-03-03 (10 months ago)",
    "cik": 1745201,
    "sec_name": "Viking Holdings Ltd",
    "current_tickers": [
