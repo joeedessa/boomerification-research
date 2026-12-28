@@ -1,7 +1,7 @@
 {
  "_meta": {
   "description": "Company fundamentals from SEC XBRL frames \u2014 revenue and operating margin, used to test the utilisation and wage findings against filed numbers rather than sector narrative.",
-  "as_of": "2026-12-21T16:46:57+00:00",
+  "as_of": "2026-12-28T17:39:08+00:00",
   "years": [
    2019,
    2020,
@@ -182,7 +182,7 @@
   "UBS": {
    "kind": "stopped-reporting",
    "severity": "medium",
-   "detail": "last periodic filing 2026-03-09 (9 months ago)",
+   "detail": "last periodic filing 2026-03-09 (10 months ago)",
    "cik": 1610520,
    "sec_name": "UBS Group AG",
    "current_tickers": [
